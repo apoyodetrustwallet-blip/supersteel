@@ -194,27 +194,27 @@
             </div>
             <div class="flex items-center space-x-3">
                 <a href="#" aria-label="LinkedIn"
-                    class="w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-md hover:scale-110 hover:shadow-xl transition-all duration-300"
+                    class="social-icon w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-lg hover:scale-110 active:scale-95 hover:shadow-xl transition-all duration-200"
                     style="background:#0A66C2;">
                     <i class="fab fa-linkedin-in"></i>
                 </a>
                 <a href="#" aria-label="Facebook"
-                    class="w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-md hover:scale-110 hover:shadow-xl transition-all duration-300"
+                    class="social-icon w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-lg hover:scale-110 active:scale-95 hover:shadow-xl transition-all duration-200"
                     style="background:#1877F2;">
                     <i class="fab fa-facebook-f"></i>
                 </a>
                 <a href="#" aria-label="X (Twitter)"
-                    class="w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-md hover:scale-110 hover:shadow-xl transition-all duration-300"
-                    style="background:#000000;">
+                    class="social-icon w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-lg hover:scale-110 active:scale-95 hover:shadow-xl transition-all duration-200"
+                    style="background:#1a1a1a;">
                     <i class="fab fa-x-twitter"></i>
                 </a>
                 <a href="#" aria-label="Instagram"
-                    class="w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-md hover:scale-110 hover:shadow-xl transition-all duration-300"
+                    class="social-icon w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-lg hover:scale-110 active:scale-95 hover:shadow-xl transition-all duration-200"
                     style="background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF,#515BD4);">
                     <i class="fab fa-instagram"></i>
                 </a>
                 <a href="#" aria-label="YouTube"
-                    class="w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-md hover:scale-110 hover:shadow-xl transition-all duration-300"
+                    class="social-icon w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-lg hover:scale-110 active:scale-95 hover:shadow-xl transition-all duration-200"
                     style="background:#FF0000;">
                     <i class="fab fa-youtube"></i>
                 </a>

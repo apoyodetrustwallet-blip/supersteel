@@ -148,3 +148,13 @@ select:focus[data-flux-control] {
 footer :where(a, a:visited) {
   color: #ffffff;
 }
+
+/* Social icons — always white text, colored backgrounds, tap-friendly */
+.social-icon,
+.social-icon:visited,
+.social-icon:hover,
+.social-icon:active {
+  color: #ffffff !important;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
