@@ -6,7 +6,7 @@
         </div>
         <div class="flex flex-wrap items-center justify-center gap-10">
             @foreach ([1, 2, 3, 4, 5, 6, 7, 8, 9] as $i)
-            <div class="flex items-center justify-center w-36 h-24 grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100">
+            <div class="flex items-center justify-center w-36 h-24 lg:grayscale lg:opacity-70 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
                 <img src="{{ asset('assets/images/clientele/client-' . $i . '.jpg') }}"
                      alt="Client {{ $i }}"
                      class="max-h-full max-w-full object-contain">
