@@ -9,7 +9,7 @@
                <!-- Project 1 -->
                <div class="bg-white rounded-lg overflow-hidden hover:shadow-2xl transition-all duration-300 group">
                    <div class="h-64 overflow-hidden">
-                       <img src="{{ asset('assets/images/portfolio/portfolio-1.jpg') }}" alt="Portfolio Project 1"
+                       <img src="{{ asset('assets/images/portfolio/Picture1.jpg') }}" alt="Portfolio Project 1"
                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                    </div>
                    <div class="p-8">
@@ -23,7 +23,7 @@
                <!-- Project 2 -->
                <div class="bg-white rounded-lg overflow-hidden hover:shadow-2xl transition-all duration-300 group">
                    <div class="h-64 overflow-hidden">
-                       <img src="{{ asset('assets/images/portfolio/portfolio-2.jpg') }}" alt="Portfolio Project 2"
+                       <img src="{{ asset('assets/images/portfolio/Picture2.jpg') }}" alt="Portfolio Project 2"
                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                    </div>
                    <div class="p-8">
@@ -37,7 +37,7 @@
                <!-- Project 3 -->
                <div class="bg-white rounded-lg overflow-hidden hover:shadow-2xl transition-all duration-300 group">
                    <div class="h-64 overflow-hidden">
-                       <img src="{{ asset('assets/images/portfolio/portfolio-3.jpg') }}" alt="Portfolio Project 3"
+                       <img src="{{ asset('assets/images/portfolio/Picture3.jpg') }}" alt="Portfolio Project 3"
                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                    </div>
                    <div class="p-8">
