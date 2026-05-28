@@ -46,10 +46,9 @@
                     </div>
                     <h3 class="font-playfair text-2xl font-bold text-wilmer-heading mb-4">Call Us</h3>
                     <p class="text-gray-600 leading-relaxed">
-                        <a href="tel:+234(0)2062293563" class="block hover:text-wilmer-orange transition-colors">+(234)
-                            (0)206-2293563</a>
-                        <a href="mailto:info@supasteel.com.ng"
-                            class="block hover:text-wilmer-orange transition-colors">info@supasteel.com.ng</a>
+                        <a href="tel:+2342062293563" class="block hover:text-wilmer-orange transition-colors">+234 (0)206-2293563</a>
+                        <a href="tel:+2348034914058" class="block hover:text-wilmer-orange transition-colors">+234 (0)803-491-4058</a>
+                        <a href="mailto:info@supasteel.com.ng" class="block hover:text-wilmer-orange transition-colors mt-1">info@supasteel.com.ng</a>
                     </p>
                 </div>
 
@@ -61,10 +60,21 @@
                         <i class="fas fa-clock text-3xl"></i>
                     </div>
                     <h3 class="font-playfair text-2xl font-bold text-wilmer-heading mb-4">Working Hours</h3>
-                    <p class="text-gray-600 leading-relaxed">
-                        Monday - Friday: 8am - 5pm<br>
-                        Saturday - Sunday: Closed
+                    <p class="text-gray-600 leading-relaxed mb-3">
+                        Monday - Saturday: 8:00am - 5:30pm<br>
+                        Sunday: Closed
                     </p>
+                    <div id="business-status" class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-sm font-bold"></div>
+                    <script>
+                        (function(){
+                            var now = new Date(new Date().toLocaleString('en-US',{timeZone:'Africa/Lagos'}));
+                            var day = now.getDay(); var t = now.getHours()*60+now.getMinutes();
+                            var isOpen = day>=1 && day<=6 && t>=480 && t<1050;
+                            var el = document.getElementById('business-status');
+                            el.innerHTML = (isOpen ? '<span style="width:8px;height:8px;border-radius:50%;background:#16a34a;display:inline-block"></span> Open Now' : '<span style="width:8px;height:8px;border-radius:50%;background:#dc2626;display:inline-block"></span> Closed Now');
+                            el.style.cssText = isOpen ? 'background:#dcfce7;color:#15803d;display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:9999px;font-size:.85rem;font-weight:700' : 'background:#fee2e2;color:#b91c1c;display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:9999px;font-size:.85rem;font-weight:700';
+                        })();
+                    </script>
                 </div>
             </div>
         </div>
