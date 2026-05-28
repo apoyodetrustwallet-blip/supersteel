@@ -76,11 +76,16 @@
             <div class="flex flex-col lg:flex-row gap-0 shadow-2xl rounded-lg overflow-hidden">
 
                 <!-- Map (Left Side) -->
-                <div class="w-full lg:w-1/2 min-h-[280px] md:min-h-[400px] lg:min-h-[500px] bg-gray-200 relative">
+                <div class="w-full lg:w-1/2 min-h-[280px] md:min-h-[400px] lg:min-h-[500px] bg-gray-200 relative flex flex-col">
                     <iframe
-                        src="https://maps.google.com/maps?q=10.4485074,7.4147004&z=17&t=k&output=embed"
-                        class="absolute inset-0 w-full h-full" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=7.4067%2C10.4405%2C7.4227%2C10.4565&layer=mapnik&marker=10.4485074%2C7.4147004"
+                        class="w-full flex-1 min-h-[260px] md:min-h-[400px] lg:min-h-[460px]" style="border:0;" allowfullscreen="" loading="lazy">
                     </iframe>
+                    <a href="https://www.google.com/maps/search/supasteel+limited+kaduna/@10.4485074,7.4147004,750m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MDUyMC4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank" rel="noopener"
+                        class="flex items-center justify-center gap-2 bg-wilmer-heading text-white text-sm font-bold uppercase tracking-widest py-3 hover:bg-wilmer-orange transition-colors duration-300">
+                        <i class="fas fa-map-marker-alt"></i> View on Google Maps
+                    </a>
                 </div>
 
                 <!-- Form (Right Side) -->
