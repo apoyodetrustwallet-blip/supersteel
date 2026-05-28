@@ -33,7 +33,9 @@
                 </div>
             </div>
             <div class="flex items-center space-x-4">
-                <a href="https://www.linkedin.com/company/supasteel-limited/" target="_blank" rel="noopener" class="hover:text-wilmer-orange transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+                <a href="https://www.linkedin.com/company/supasteel-limited/" target="_blank" rel="noopener" class="flex items-center hover:opacity-75 transition-opacity" aria-label="LinkedIn">
+                    <span style="font-family:Arial,sans-serif;font-weight:900;font-size:1.15rem;color:#0A66C2;letter-spacing:-0.5px;">Linked</span><span style="font-family:Arial,sans-serif;font-weight:900;font-size:1.15rem;background:#0A66C2;color:#fff;padding:1px 5px;border-radius:3px;">in</span>
+                </a>
             </div>
         </div>
     </div>
@@ -192,10 +194,8 @@
                 <p class="text-gray-500">&copy; {{ date('Y') }} SUPASTEEL LIMITED, All Rights Reserved</p>
             </div>
             <div class="flex items-center">
-                <a href="https://www.linkedin.com/company/supasteel-limited/" target="_blank" rel="noopener" aria-label="LinkedIn"
-                    class="social-icon w-11 h-11 flex items-center justify-center rounded-full text-white text-xl shadow-lg hover:scale-110 active:scale-95 hover:shadow-xl transition-all duration-200"
-                    style="background:#0A66C2;">
-                    <i class="fab fa-linkedin"></i>
+                <a href="https://www.linkedin.com/company/supasteel-limited/" target="_blank" rel="noopener" class="flex items-center hover:opacity-75 active:opacity-50 transition-opacity" aria-label="LinkedIn">
+                    <span style="font-family:Arial,sans-serif;font-weight:900;font-size:1.4rem;color:#fff;letter-spacing:-0.5px;">Linked</span><span style="font-family:Arial,sans-serif;font-weight:900;font-size:1.4rem;background:#fff;color:#0A66C2;padding:1px 5px;border-radius:3px;">in</span>
                 </a>
             </div>
         </div>
