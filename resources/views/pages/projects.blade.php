@@ -35,15 +35,13 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
                 @foreach ($portfolioItems as $item)
-                    <figure class="group bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-1">
-                        <div class="relative overflow-hidden h-72">
-                            <img src="{{ asset('assets/images/portfolio/' . $item['image']) }}"
-                                 alt="{{ $item['label'] }}"
-                                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                            <div class="absolute inset-0 bg-wilmer-heading/0 group-hover:bg-wilmer-heading/30 transition-colors duration-500"></div>
-                        </div>
-                        <figcaption class="px-6 py-5 border-t-4 border-wilmer-orange">
-                            <h3 class="font-playfair text-lg font-bold text-wilmer-heading">{{ $item['label'] }}</h3>
+                    <figure class="group relative overflow-hidden rounded-xl shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 h-72">
+                        <img src="{{ asset('assets/images/portfolio/' . $item['image']) }}"
+                             alt="{{ $item['label'] }}"
+                             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <!-- Always-visible bottom label -->
+                        <figcaption class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-wilmer-heading/95 via-wilmer-heading/70 to-transparent px-5 pt-10 pb-4 border-b-4 border-wilmer-orange">
+                            <p class="text-white text-sm font-semibold leading-snug">{{ $item['label'] }}</p>
                         </figcaption>
                     </figure>
                 @endforeach
