@@ -22,9 +22,9 @@
             ['image' => 'Picture9.jpg',   'label' => 'Reconstruction of 42" Overhead Line of FCC Unit to Fractionator Condensers @ KRPC'],
             ['image' => 'Picture10.jpg',  'label' => 'Reconstruction of the Flue Gas Reboiler for PHRC'],
             ['image' => 'Picture11.jpg',  'label' => 'Cleaning, Reconstruction and Repair of Column Internals for PHRC'],
-            ['image' => 'portfolio-1.jpg','label' => 'Project Label 12'],
-            ['image' => 'portfolio-2.jpg','label' => 'Project Label 13'],
-            ['image' => 'portfolio-3.jpg','label' => 'Project Label 14'],
+            ['image' => 'portfolio-1.jpg','label' => 'EPC of burnt (32.55m Ø x 19.47m H) Floating Roof Gasoline Tank for KRPC: Completion of 6th Shell Course'],
+            ['image' => 'portfolio-2.jpg','label' => 'EPC of (51m Ø x 20.70m H) Cone Roof Raw Water Tank for PHRC: Gritblasting & Painting'],
+            ['image' => 'portfolio-3.jpg','label' => 'EPC of (23.22m Ø x 14.20m H) Cone Roof Heavy Slop Tank for PHRC: Erection of Center Column and Roof Rafter'],
         ];
     @endphp
 
