@@ -11,20 +11,17 @@
 
     @php
         $portfolioItems = [
-            ['image' => 'Picture1.jpg',   'label' => 'EPC of burnt (32.55m Ø x 19.47m H) Floating Roof Gasoline Tank for KRPC: Completion of 6th Shell Course'],
-            ['image' => 'Picture2.jpg',   'label' => 'EPC of (51m Ø x 20.70m H) Cone Roof Raw Water Tank for PHRC: Gritblasting & Painting'],
-            ['image' => 'Picture3.jpg',   'label' => 'EPC of (23.22m Ø x 14.20m H) Cone Roof Heavy Slop Tank for PHRC: Erection of Center Column and Roof Rafter'],
-            ['image' => 'Picture4.jpg',   'label' => 'Fabrication of Stainless Steel Air Grid for FCC for KRPC'],
-            ['image' => 'Picture5.jpg',   'label' => 'Repair of Overhead Receiver Drum for KRPC'],
-            ['image' => 'Picture6.jpg',   'label' => 'Jetblasting of Heat Exchanger Bundle @ PHRC'],
-            ['image' => 'Picture7.jpg',   'label' => 'Insitu Mechanical Pulling of Pipes from Fixed Heat Exchanger Tube Bundle @ KRPC'],
-            ['image' => 'Picture8.jpg',   'label' => 'Reconstruction of Orifice Chamber of the FCC @ PHRC'],
-            ['image' => 'Picture9.jpg',   'label' => 'Reconstruction of 42" Overhead Line of FCC Unit to Fractionator Condensers @ KRPC'],
-            ['image' => 'Picture10.jpg',  'label' => 'Reconstruction of the Flue Gas Reboiler for PHRC'],
-            ['image' => 'Picture11.jpg',  'label' => 'Cleaning, Reconstruction and Repair of Column Internals for PHRC'],
-            ['image' => 'portfolio-1.jpg','label' => 'EPC of burnt (32.55m Ø x 19.47m H) Floating Roof Gasoline Tank for KRPC: Completion of 6th Shell Course'],
-            ['image' => 'portfolio-2.jpg','label' => 'EPC of (51m Ø x 20.70m H) Cone Roof Raw Water Tank for PHRC: Gritblasting & Painting'],
-            ['image' => 'portfolio-3.jpg','label' => 'EPC of (23.22m Ø x 14.20m H) Cone Roof Heavy Slop Tank for PHRC: Erection of Center Column and Roof Rafter'],
+            ['image' => 'Picture1.jpg',  'label' => 'Engineering, Procurement and Construction of burnt (32.55m Ø x 19.47m H) Floating Roof Gasoline Tank for KRPC: Completion of 6th Shell Course'],
+            ['image' => 'Picture2.jpg',  'label' => 'Engineering, Procurement and Construction of (51m Ø x 20.70m H) Cone Roof Raw Water for PHRC: Gritblasting & Painting'],
+            ['image' => 'Picture3.jpg',  'label' => 'Engineering, Procurement and Construction of (23.22m Ø x 14.20m H) Cone Roof Heavy Slop Tank for PHRC: Erection of Center column and Roof Rafter'],
+            ['image' => 'Picture4.jpg',  'label' => 'Fabrication of stainless steel air grid for FCC for KRPC'],
+            ['image' => 'Picture5.jpg',  'label' => 'Repair of overhead receiver drum for KRPC'],
+            ['image' => 'Picture6.jpg',  'label' => 'Jetblasting of heat exchanger bundle @PHRC'],
+            ['image' => 'Picture7.jpg',  'label' => 'Insitu mechanical pulling of pipes from fixed heat exchanger tube bundle @KRPC'],
+            ['image' => 'Picture8.jpg',  'label' => 'Reconstruction of Orifice chamber of the FCC @ PHRC'],
+            ['image' => 'Picture9.jpg',  'label' => 'Reconstruction of 42" overhead line of FCC unit to fractionator Condensers @ KRPC'],
+            ['image' => 'Picture10.jpg', 'label' => 'Reconstruction of the flue gas reboiler for PHRC'],
+            ['image' => 'Picture11.jpg', 'label' => 'Cleaning, reconstruction and repair of column internals for PHRC'],
         ];
     @endphp
 
