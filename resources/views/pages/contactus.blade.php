@@ -78,15 +78,14 @@
                 <!-- Map (Left Side) -->
                 <div class="w-full lg:w-1/2 min-h-[280px] md:min-h-[400px] lg:min-h-[500px] bg-gray-200 relative">
                     <iframe
-                        src="https://www.google.com/maps/place/Supasteel+Ltd/@9.7758011,6.788126,9z/data=!4m10!1m2!2m1!1ssupasteel+limited+pan+drive!3m6!1s0x104d35e0c930f279:0x3642141c40e2b45e!8m2!3d10.4485438!4d7.4181587!15sChtzdXBhc3RlZWwgbGltaXRlZCBwYW4gZHJpdmWSARRjb25zdHJ1Y3Rpb25fY29tcGFueeABAA!16s%2Fg%2F11c1ljrk7y?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D"
-                        class="absolute inset-0 w-full h-full" style="border:0;" allowfullscreen="" loading="lazy">
+                        src="https://maps.google.com/maps?q=10.4485074,7.4147004&z=17&t=k&output=embed"
+                        class="absolute inset-0 w-full h-full" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
                     </iframe>
                 </div>
 
                 <!-- Form (Right Side) -->
                 <div class="w-full lg:w-1/2 p-6 md:p-10 lg:p-16 bg-white">
-                    <span class="text-wilmer-orange font-bold uppercase tracking-widest text-sm">Get In Touch</span>
-                    <h2 class="font-playfair text-4xl font-bold text-wilmer-heading mt-2 mb-8">Send Us A Message</h2>
+                    <h2 class="font-playfair text-4xl font-bold text-wilmer-heading mb-8">Send Us A Message</h2>
 
                     <form action="#" method="POST" class="space-y-6">
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
