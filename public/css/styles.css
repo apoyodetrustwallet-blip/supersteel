@@ -1,0 +1,36 @@
+
+   .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 10, 0.5), rgba(0, 0, 10, 0.5)), url('../assets/images/hero/hero-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+.nav-link-hover {
+    position: relative;
+}
+
+.nav-link-hover::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -2px;
+    left: 0;
+    background-color: #ff5e14;
+    transition: width 0.3s ease;
+}
+
+.nav-link-hover:hover::after {
+    width: 100%;
+}
+
+.sticky-header {
+    transition: all 0.3s ease;
+}
+
+.sticky-header.scrolled {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}

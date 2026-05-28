@@ -1,0 +1,8 @@
+node_modules
+vendor
+.git
+.env
+.env.local
+.phpunit.cache
+tests
+portfolio images
