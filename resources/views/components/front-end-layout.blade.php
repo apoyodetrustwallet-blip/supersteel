@@ -33,8 +33,7 @@
                 </div>
             </div>
             <div class="flex items-center space-x-4">
-                <a href="#" class="hover:text-wilmer-orange transition-colors"><i
-                        class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="hover:text-wilmer-orange transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
             </div>
         </div>
     </div>
@@ -155,7 +154,7 @@
                         <span>info@supasteel.com.ng</span>
                     </div>
                     <div class="flex items-center">
-                        <i class="fab fa-linkedin text-wilmer-orange mr-4"></i>
+                        <i class="fab fa-linkedin text-wilmer-orange mr-4 text-xl"></i>
                         <span>Supasteel Limited</span>
                     </div>
                     <div class="flex items-center">
@@ -192,31 +191,11 @@
                 </div>
                 <p class="text-gray-500">&copy; {{ date('Y') }} SUPASTEEL LIMITED, All Rights Reserved</p>
             </div>
-            <div class="flex items-center space-x-3">
+            <div class="flex items-center">
                 <a href="#" aria-label="LinkedIn"
-                    class="social-icon w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-lg hover:scale-110 active:scale-95 hover:shadow-xl transition-all duration-200"
+                    class="social-icon w-11 h-11 flex items-center justify-center rounded-full text-white text-xl shadow-lg hover:scale-110 active:scale-95 hover:shadow-xl transition-all duration-200"
                     style="background:#0A66C2;">
-                    <i class="fab fa-linkedin-in"></i>
-                </a>
-                <a href="#" aria-label="Facebook"
-                    class="social-icon w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-lg hover:scale-110 active:scale-95 hover:shadow-xl transition-all duration-200"
-                    style="background:#1877F2;">
-                    <i class="fab fa-facebook-f"></i>
-                </a>
-                <a href="#" aria-label="X (Twitter)"
-                    class="social-icon w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-lg hover:scale-110 active:scale-95 hover:shadow-xl transition-all duration-200"
-                    style="background:#1a1a1a;">
-                    <i class="fab fa-x-twitter"></i>
-                </a>
-                <a href="#" aria-label="Instagram"
-                    class="social-icon w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-lg hover:scale-110 active:scale-95 hover:shadow-xl transition-all duration-200"
-                    style="background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF,#515BD4);">
-                    <i class="fab fa-instagram"></i>
-                </a>
-                <a href="#" aria-label="YouTube"
-                    class="social-icon w-11 h-11 flex items-center justify-center rounded-full text-white text-lg shadow-lg hover:scale-110 active:scale-95 hover:shadow-xl transition-all duration-200"
-                    style="background:#FF0000;">
-                    <i class="fab fa-youtube"></i>
+                    <i class="fab fa-linkedin"></i>
                 </a>
             </div>
         </div>
