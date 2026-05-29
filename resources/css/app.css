@@ -158,3 +158,11 @@ footer :where(a, a:visited) {
   -webkit-tap-highlight-color: transparent;
   touch-action: manipulation;
 }
+
+/* Force white text on any <a> that explicitly uses text-white */
+a.text-white,
+a.text-white:visited,
+a.text-white:hover,
+a.text-white:active {
+  color: #ffffff !important;
+}
